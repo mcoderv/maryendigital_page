@@ -1,0 +1,41 @@
+{
+  "idioma": "en",
+  "titulo": "Maryen Digital",
+  "frase_principal": "Ultra-fast, modern websites that get you online at affordable prices.",
+  "whatsapp_numero": "584121234567",
+  "whatsapp_texto": "WhatsApp Us",
+  "cta_texto": "Email Us",
+  "cta_enlace": "mailto:contacto@maryendigital.com",
+  "menu": {
+    "inicio": "Home",
+    "servicios": "Services",
+    "contacto": "Contact"
+  },
+  "servicios": [
+    {
+      "titulo": "Website Modernization",
+      "descripcion": "We transform your slow, outdated website into a fast, secure, mobile-friendly page."
+    },
+    {
+      "titulo": "New Websites from Scratch",
+      "descripcion": "We design your professional digital presence with clean templates, ready to showcase your products or services."
+    },
+    {
+      "titulo": "Zero Maintenance",
+      "descripcion": "No monthly hosting fees. You only pay for your yearly domain, and it stays in your name."
+    }
+  ],
+  "beneficios_titulo": "The simple solution for you",
+  "beneficios": [
+    {
+      "titulo": "Get found on Google and Maps",
+      "descripcion": "We build your website and set up your Google business profile together. Customers find you on Search and Maps, with the right address and hours."
+    },
+    {
+      "titulo": "Direct contact, no runaround",
+      "descripcion": "WhatsApp button, call, or email. Your customers reach you in one click, information instantly."
+    }
+  ],
+  "servicios_titulo": "Our Services",
+  "footer_texto": "All rights reserved."
+}

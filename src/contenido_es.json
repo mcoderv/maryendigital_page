@@ -1,0 +1,41 @@
+{
+  "idioma": "es",
+  "titulo": "Maryen Digital",
+  "frase_principal": "Páginas web ultrarrápidas, modernas y presentes en internet a precios accesibles.",
+  "whatsapp_numero": "584121234567",
+  "whatsapp_texto": "Escríbenos por WhatsApp",
+  "cta_texto": "Escríbenos por Correo",
+  "cta_enlace": "mailto:contacto@maryendigital.com",
+  "menu": {
+    "inicio": "Inicio",
+    "servicios": "Servicios",
+    "contacto": "Contacto"
+  },
+  "servicios": [
+    {
+      "titulo": "Modernización de Webs Antiguas",
+      "descripcion": "Transformamos tu sitio web lento y obsoleto en una página rápida, segura y adaptable a celulares."
+    },
+    {
+      "titulo": "Webs Nuevas desde Cero",
+      "descripcion": "Diseñamos tu presencia digital profesional con plantillas limpias, listas para mostrar tus productos o servicios."
+    },
+    {
+      "titulo": "Mantenimiento Cero",
+      "descripcion": "Sin mensualidades de hosting. Solo pagas tu dominio anual, y queda a tu nombre."
+    }
+  ],
+  "beneficios_titulo": "La solución sencilla para usted",
+  "beneficios": [
+    {
+      "titulo": "Te encuentran en Google y Maps",
+      "descripcion": "Creamos tu web y configuramos tu ficha de Google juntos. Tus clientes te encuentran en el buscador y en Maps, con dirección y horarios correctos."
+    },
+    {
+      "titulo": "Contacto directo y sin rodeos",
+      "descripcion": "Botón WhatsApp, llamada o correo. Tus clientes te contactan en un clic, información al instante."
+    }
+  ],
+  "servicios_titulo": "Nuestros Servicios",
+  "footer_texto": "Todos los derechos reservados."
+}
